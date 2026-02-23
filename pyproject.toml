@@ -1,0 +1,19 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "darkmesh-skill-warm-intro"
+version = "0.1.0"
+description = "Warm intro skill plugin for darkmesh-sdl"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi",
+  "pydantic",
+  "requests",
+]
+
+[tool.setuptools.packages.find]
+include = ["darkmesh_skill_warm_intro*"]
